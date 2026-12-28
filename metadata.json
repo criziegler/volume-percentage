@@ -1,0 +1,8 @@
+{
+  "name": "Volume Percentage",
+  "description": "Show Volume Percentage for Microphone and Sound in QuickSettings",
+  "uuid": "volume-percentage@criziegler",
+  "shell-version": [
+    "51"
+  ]
+}
